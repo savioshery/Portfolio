@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Savio Shery — 20-year-old BTech Information Technology student, aspiring Software Developer and Web Developer. Explore projects, skills, and resume." />
+  <meta name="theme-color" content="#05060a" />
+  <title>Savio Shery | IT Student &amp; Software Developer</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Ambient Futuristic Background -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--blue" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--purple" aria-hidden="true"></div>
+  <div class="cursor-spotlight" id="cursor-spotlight" aria-hidden="true"></div>
+
+  <!-- Sticky Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#home" class="brand" aria-label="Savio Shery Home">
+        <span class="brand__mark">&lt;S/&gt;</span>
+        <span class="brand__text">Savio<span class="accent">Shery</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          class="icon-btn"
+          id="theme-toggle"
+          type="button"
+          aria-label="Toggle dark and light mode"
+          title="Toggle theme"
+        >
+          <svg class="icon icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="assets/Savio_Shery_Resume.pdf" download="Savio_Shery_Resume.pdf" class="btn btn--sm btn--outline nav-resume">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          <span>Resume</span>
+        </a>
+
+        <button
+          class="hamburger"
+          id="hamburger"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav class="mobile-menu__nav" aria-label="Mobile Navigation">
+        <a href="#home" class="mobile-link">Home</a>
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#skills" class="mobile-link">Skills</a>
+        <a href="#projects" class="mobile-link">Projects</a>
+        <a href="#education" class="mobile-link">Education</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+        <a href="assets/Savio_Shery_Resume.pdf" download="Savio_Shery_Resume.pdf" class="btn btn--primary mobile-resume">
+          Download Resume
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero section">
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to Internships &amp; Software Developer Placements</span>
+          </div>
+
+          <h1 class="hero__title">
+            Hi, I'm <span class="gradient-text">Savio Shery</span>
+          </h1>
+
+          <p class="hero__typing" aria-live="polite">
+            <span class="typing-prefix">&gt;_</span>
+            <span id="typing-text" class="typing-value">IT Student</span><span class="typing-cursor" aria-hidden="true">|</span>
+          </p>
+
+          <p class="hero__subtitle">
+            20-year-old BTech Information Technology student crafting clean, responsive web experiences
+            and reliable software solutions with modern engineering fundamentals.
+          </p>
+
+          <div class="hero__cta">
+            <a href="#projects" class="btn btn--primary">
+              <span>View Projects</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="assets/Savio_Shery_Resume.pdf" download="Savio_Shery_Resume.pdf" class="btn btn--glass">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download Resume</span>
+            </a>
+            <a href="#contact" class="btn btn--ghost">Contact Me</a>
+          </div>
+
+          <div class="hero__socials">
+            <a href="https://github.com/savioshery" target="_blank" rel="noopener noreferrer" class="social-chip" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://linkedin.com/in/savioshery" target="_blank" rel="noopener noreferrer" class="social-chip" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="mailto:savio.shery@example.com" class="social-chip" aria-label="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <span>Email</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Developer Terminal & Profile Photo -->
+        <div class="hero__visual reveal" data-delay="150">
+          <div class="profile-frame glass-card">
+            <div class="profile-frame__ring">
+              <img src="assets/profile.jpg" alt="Savio Shery" class="profile-frame__img" />
+            </div>
+            <div class="profile-frame__meta">
+              <span class="profile-frame__name">Savio Shery</span>
+              <span class="profile-frame__role">BTech IT &bull; Age 20</span>
+            </div>
+          </div>
+
+          <div class="terminal-card glass-card">
+            <div class="terminal-card__header">
+              <div class="terminal-dots" aria-hidden="true">
+                <span class="dot dot--red"></span>
+                <span class="dot dot--yellow"></span>
+                <span class="dot dot--green"></span>
+              </div>
+              <span class="terminal-title">savio.profile.json</span>
+              <button class="terminal-copy" id="copy-profile-btn" type="button" title="Copy developer profile JSON">
+                Copy
+              </button>
+            </div>
+            <pre class="terminal-card__body"><code id="profile-code">{
+  <span class="key">"name"</span>: <span class="str">"Savio Shery"</span>,
+  <span class="key">"age"</span>: <span class="num">20</span>,
+  <span class="key">"degree"</span>: <span class="str">"BTech in Information Technology"</span>,
+  <span class="key">"status"</span>: <span class="str">"Currently Pursuing"</span>,
+  <span class="key">"roles"</span>: [
+    <span class="str">"IT Student"</span>,
+    <span class="str">"Web Developer"</span>,
+    <span class="str">"Software Developer"</span>
+  ],
+  <span class="key">"coreStack"</span>: [
+    <span class="str">"HTML"</span>, <span class="str">"CSS"</span>, <span class="str">"JavaScript"</span>,
+    <span class="str">"Python"</span>, <span class="str">"C"</span>, <span class="str">"Java"</span>, <span class="str">"SQL"</span>, <span class="str">"Git"</span>
+  ],
+  <span class="key">"openToOpportunities"</span>: <span class="bool">true</span>
+}</code></pre>
+            <div class="terminal-card__footer">
+              <span class="terminal-badge">Ready for GitHub Pages</span>
+              <span class="terminal-pulse">● System Online</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 / ABOUT ME</span>
+          <h2 class="section-title">Engineering Curiosity Meets <span class="gradient-text">Clean Code</span></h2>
+        </div>
+
+        <div class="about__grid">
+          <div class="glass-card about__bio reveal">
+            <p class="about__lead">
+              Hello! I'm <strong>Savio Shery</strong>, a 20-year-old BTech Information Technology student
+              with a strong passion for coding, modern web development, and building software that solves real-world problems.
+            </p>
+            <p>
+              I enjoy turning complex logic into intuitive, responsive interfaces and scalable applications.
+              From writing low-level algorithms in C and object-oriented systems in Java and Python to crafting
+              interactive web experiences with HTML5, CSS3, and Vanilla JavaScript, I focus on writing clean,
+              maintainable code and continuously sharpening my computer science fundamentals.
+            </p>
+            <div class="about__highlights">
+              <div class="highlight-item">
+                <span class="highlight-label">Focus</span>
+                <span class="highlight-value">Full-Stack Web &amp; Software Dev</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-label">Mindset</span>
+                <span class="highlight-value">Continuous Learner &amp; Builder</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about__stats reveal" data-delay="120">
+            <div class="stat-card glass-card">
+              <span class="stat-card__num">20</span>
+              <span class="stat-card__label">Years Old</span>
+              <span class="stat-card__sub">Driven &amp; detail-oriented</span>
+            </div>
+            <div class="stat-card glass-card">
+              <span class="stat-card__num">BTech</span>
+              <span class="stat-card__label">Information Tech</span>
+              <span class="stat-card__sub">Currently pursuing</span>
+            </div>
+            <div class="stat-card glass-card">
+              <span class="stat-card__num">8+</span>
+              <span class="stat-card__label">Core Technologies</span>
+              <span class="stat-card__sub">Web, OOP, DB &amp; VCS</span>
+            </div>
+            <div class="stat-card glass-card">
+              <span class="stat-card__num">100%</span>
+              <span class="stat-card__label">Placement Ready</span>
+              <span class="stat-card__sub">Internships &amp; entry roles</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02 / TECH STACK</span>
+          <h2 class="section-title">Skills &amp; <span class="gradient-text">Technologies</span></h2>
+          <p class="section-desc">Core languages, web technologies, and developer tools I work with.</p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter skills by category">
+          <button class="filter-btn active" type="button" data-skill-filter="all">All</button>
+          <button class="filter-btn" type="button" data-skill-filter="frontend">Frontend</button>
+          <button class="filter-btn" type="button" data-skill-filter="programming">Programming</button>
+          <button class="filter-btn" type="button" data-skill-filter="tools">Database &amp; Tools</button>
+        </div>
+
+        <div class="skills__grid">
+          <article class="skill-card glass-card reveal" data-skill-category="frontend">
+            <div class="skill-card__top">
+              <span class="skill-badge">&lt;/&gt;</span>
+              <span class="skill-cat">Frontend</span>
+            </div>
+            <h3>HTML5</h3>
+            <p>Semantic markup, accessible structures, SEO-friendly layouts.</p>
+            <div class="skill-meter" aria-label="Proficiency 95%">
+              <div class="skill-meter__bar" style="--level: 95%"></div>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal" data-skill-category="frontend">
+            <div class="skill-card__top">
+              <span class="skill-badge">{ }</span>
+              <span class="skill-cat">Frontend</span>
+            </div>
+            <h3>CSS3</h3>
+            <p>Flexbox, Grid, glassmorphism, animations, responsive design.</p>
+            <div class="skill-meter" aria-label="Proficiency 92%">
+              <div class="skill-meter__bar" style="--level: 92%"></div>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal" data-skill-category="frontend">
+            <div class="skill-card__top">
+              <span class="skill-badge">JS</span>
+              <span class="skill-cat">Frontend</span>
+            </div>
+            <h3>JavaScript</h3>
+            <p>ES6+, DOM manipulation, async workflows, interactive UI logic.</p>
+            <div class="skill-meter" aria-label="Proficiency 88%">
+              <div class="skill-meter__bar" style="--level: 88%"></div>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal" data-skill-category="programming">
+            <div class="skill-card__top">
+              <span class="skill-badge">PY</span>
+              <span class="skill-cat">Programming</span>
+            </div>
+            <h3>Python</h3>
+            <p>Scripting, problem solving, data structures, backend logic.</p>
+            <div class="skill-meter" aria-label="Proficiency 86%">
+              <div class="skill-meter__bar" style="--level: 86%"></div>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal" data-skill-category="programming">
+            <div class="skill-card__top">
+              <span class="skill-badge">C</span>
+              <span class="skill-cat">Programming</span>
+            </div>
+            <h3>C</h3>
+            <p>Memory management, pointers, core algorithms &amp; system basics.</p>
+            <div class="skill-meter" aria-label="Proficiency 84%">
+              <div class="skill-meter__bar" style="--level: 84%"></div>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal" data-skill-category="programming">
+            <div class="skill-card__top">
+              <span class="skill-badge">JV</span>
+              <span class="skill-cat">Programming</span>
+            </div>
+            <h3>Java</h3>
+            <p>Object-oriented design, collections, exception handling &amp; DSA.</p>
+            <div class="skill-meter" aria-label="Proficiency 85%">
+              <div class="skill-meter__bar" style="--level: 85%"></div>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal" data-skill-category="tools">
+            <div class="skill-card__top">
+              <span class="skill-badge">DB</span>
+              <span class="skill-cat">Database</span>
+            </div>
+            <h3>SQL</h3>
+            <p>Relational schema design, joins, aggregations &amp; query tuning.</p>
+            <div class="skill-meter" aria-label="Proficiency 82%">
+              <div class="skill-meter__bar" style="--level: 82%"></div>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal" data-skill-category="tools">
+            <div class="skill-card__top">
+              <span class="skill-badge">GIT</span>
+              <span class="skill-cat">Version Control</span>
+            </div>
+            <h3>Git</h3>
+            <p>Branching workflows, pull requests, collaboration &amp; GitHub Pages.</p>
+            <div class="skill-meter" aria-label="Proficiency 88%">
+              <div class="skill-meter__bar" style="--level: 88%"></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03 / FEATURED WORK</span>
+          <h2 class="section-title">Selected <span class="gradient-text">Projects</span></h2>
+          <p class="section-desc">Interactive builds demonstrating frontend craft, algorithms, and database thinking.</p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn active" type="button" data-project-filter="all">All Projects</button>
+          <button class="filter-btn" type="button" data-project-filter="web">Web Apps</button>
+          <button class="filter-btn" type="button" data-project-filter="software">Software &amp; Tools</button>
+        </div>
+
+        <div class="projects__grid">
+          <!-- Project 1 -->
+          <article class="project-card glass-card reveal" data-project-category="web">
+            <div class="project-card__media">
+              <img src="assets/project-1.svg" alt="DevPulse Analytics Dashboard preview" loading="lazy" />
+              <button class="project-preview-btn" type="button" data-project-id="0">Quick View</button>
+            </div>
+            <div class="project-card__body">
+              <div class="project-tags">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+              </div>
+              <h3>DevPulse Analytics</h3>
+              <p>A futuristic developer productivity dashboard tracking coding streaks, commit velocity, and language distribution with interactive charts.</p>
+              <div class="project-card__links">
+                <a href="https://github.com/savioshery/devpulse-analytics" target="_blank" rel="noopener noreferrer" class="btn btn--sm btn--outline">
+                  GitHub
+                </a>
+                <a href="https://savioshery.github.io/devpulse-analytics" target="_blank" rel="noopener noreferrer" class="btn btn--sm btn--primary">
+                  Live Demo
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card glass-card reveal" data-project-category="web">
+            <div class="project-card__media">
+              <img src="assets/project-2.svg" alt="CloudTask Flow Kanban Manager preview" loading="lazy" />
+              <button class="project-preview-btn" type="button" data-project-id="1">Quick View</button>
+            </div>
+            <div class="project-card__body">
+              <div class="project-tags">
+                <span>JavaScript</span>
+                <span>CSS Grid</span>
+                <span>LocalStorage</span>
+              </div>
+              <h3>CloudTask Flow</h3>
+              <p>Drag-and-drop sprint and task board built with Vanilla JS, featuring priority filters, persistent storage, and dark glassmorphic UI.</p>
+              <div class="project-card__links">
+                <a href="https://github.com/savioshery/cloudtask-flow" target="_blank" rel="noopener noreferrer" class="btn btn--sm btn--outline">
+                  GitHub
+                </a>
+                <a href="https://savioshery.github.io/cloudtask-flow" target="_blank" rel="noopener noreferrer" class="btn btn--sm btn--primary">
+                  Live Demo
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card glass-card reveal" data-project-category="software">
+            <div class="project-card__media">
+              <img src="assets/project-3.svg" alt="AlgoViz Studio Algorithm Visualizer preview" loading="lazy" />
+              <button class="project-preview-btn" type="button" data-project-id="2">Quick View</button>
+            </div>
+            <div class="project-card__body">
+              <div class="project-tags">
+                <span>JavaScript</span>
+                <span>Algorithms</span>
+                <span>Python</span>
+              </div>
+              <h3>AlgoViz Studio</h3>
+              <p>Interactive visualizer for sorting and pathfinding algorithms (QuickSort, MergeSort, BFS, Dijkstra) with step-by-step speed controls.</p>
+              <div class="project-card__links">
+                <a href="https://github.com/savioshery/algoviz-studio" target="_blank" rel="noopener noreferrer" class="btn btn--sm btn--outline">
+                  GitHub
+                </a>
+                <a href="https://savioshery.github.io/algoviz-studio" target="_blank" rel="noopener noreferrer" class="btn btn--sm btn--primary">
+                  Live Demo
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card glass-card reveal" data-project-category="software">
+            <div class="project-card__media">
+              <img src="assets/project-4.svg" alt="QueryCraft SQL Schema Explorer preview" loading="lazy" />
+              <button class="project-preview-btn" type="button" data-project-id="3">Quick View</button>
+            </div>
+            <div class="project-card__body">
+              <div class="project-tags">
+                <span>SQL</span>
+                <span>Java</span>
+                <span>HTML/CSS</span>
+              </div>
+              <h3>QueryCraft Explorer</h3>
+              <p>Visual relational schema explorer and SQL query builder designed to help students practice joins, indexing, and normalization.</p>
+              <div class="project-card__links">
+                <a href="https://github.com/savioshery/querycraft-explorer" target="_blank" rel="noopener noreferrer" class="btn btn--sm btn--outline">
+                  GitHub
+                </a>
+                <a href="https://savioshery.github.io/querycraft-explorer" target="_blank" rel="noopener noreferrer" class="btn btn--sm btn--primary">
+                  Live Demo
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04 / ACADEMIC BACKGROUND</span>
+          <h2 class="section-title">Education &amp; <span class="gradient-text">Coursework</span></h2>
+        </div>
+
+        <div class="timeline reveal">
+          <div class="timeline-item glass-card">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-header">
+              <div>
+                <span class="timeline-badge">Currently Pursuing</span>
+                <h3>Bachelor of Technology (BTech) in Information Technology</h3>
+                <p class="timeline-org">Department of Information Technology</p>
+              </div>
+              <span class="timeline-year">2023 – Present</span>
+            </div>
+            <p class="timeline-desc">
+              Building a strong engineering foundation in software design, algorithms, databases, and full-stack web technologies
+              while actively developing personal projects for software developer placements.
+            </p>
+            <div class="coursework-tags">
+              <span>Data Structures &amp; Algorithms</span>
+              <span>Database Management Systems (SQL)</span>
+              <span>Object-Oriented Programming (Java)</span>
+              <span>Operating Systems</span>
+              <span>Computer Networks</span>
+              <span>Web Technologies</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">05 / GET IN TOUCH</span>
+          <h2 class="section-title">Let's Build Something <span class="gradient-text">Together</span></h2>
+          <p class="section-desc">Have an internship, placement opportunity, or collaboration in mind? Reach out anytime.</p>
+        </div>
+
+        <div class="contact__grid">
+          <div class="contact__info reveal">
+            <div class="glass-card contact-card">
+              <h3>Direct Channels</h3>
+              <p>Connect with me via email or developer platforms.</p>
+
+              <div class="contact-methods">
+                <div class="contact-method">
+                  <div class="contact-method__icon" aria-hidden="true">@</div>
+                  <div class="contact-method__text">
+                    <span class="label">Email</span>
+                    <a href="mailto:savio.shery@example.com">savio.shery@example.com</a>
+                  </div>
+                  <button type="button" class="copy-mini-btn" id="copy-email-btn" aria-label="Copy email address">Copy</button>
+                </div>
+
+                <a href="https://github.com/savioshery" target="_blank" rel="noopener noreferrer" class="contact-method contact-method--link">
+                  <div class="contact-method__icon" aria-hidden="true">GH</div>
+                  <div class="contact-method__text">
+                    <span class="label">GitHub</span>
+                    <span>github.com/savioshery</span>
+                  </div>
+                  <span class="arrow" aria-hidden="true">↗</span>
+                </a>
+
+                <a href="https://linkedin.com/in/savioshery" target="_blank" rel="noopener noreferrer" class="contact-method contact-method--link">
+                  <div class="contact-method__icon" aria-hidden="true">IN</div>
+                  <div class="contact-method__text">
+                    <span class="label">LinkedIn</span>
+                    <span>linkedin.com/in/savioshery</span>
+                  </div>
+                  <span class="arrow" aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <form class="glass-card contact-form reveal" id="contact-form" novalidate data-delay="120">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="e.g., Alex Johnson" required autocomplete="name" />
+                <span class="error-msg" id="name-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="alex@company.com" required autocomplete="email" />
+                <span class="error-msg" id="email-error" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Internship / Software Developer Role" required />
+              <span class="error-msg" id="subject-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about the opportunity or project..." required></textarea>
+              <span class="error-msg" id="message-error" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">
+              <span>Send Message</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#home" class="brand">
+          <span class="brand__mark">&lt;S/&gt;</span>
+          <span class="brand__text">Savio<span class="accent">Shery</span></span>
+        </a>
+        <p>BTech IT Student &bull; Aspiring Software &amp; Web Developer</p>
+      </div>
+
+      <div class="footer__links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer__socials">
+        <a href="https://github.com/savioshery" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
+        <a href="https://linkedin.com/in/savioshery" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
+        <a href="mailto:savio.shery@example.com" aria-label="Email">Email</a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>&copy; <span id="year"></span> Savio Shery. Built with HTML5, CSS3 &amp; Vanilla JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top" title="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Project Quick-View Modal -->
+  <div class="modal-backdrop" id="project-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal glass-card">
+      <button class="modal__close" id="modal-close" type="button" aria-label="Close project details">&times;</button>
+      <img id="modal-img" src="" alt="" class="modal__img" />
+      <div class="modal__body">
+        <div class="project-tags" id="modal-tags"></div>
+        <h3 id="modal-title"></h3>
+        <p id="modal-desc"></p>
+        <ul class="modal__highlights" id="modal-highlights"></ul>
+        <div class="project-card__links">
+          <a id="modal-github" href="#" target="_blank" rel="noopener noreferrer" class="btn btn--sm btn--outline">View GitHub</a>
+          <a id="modal-demo" href="#" target="_blank" rel="noopener noreferrer" class="btn btn--sm btn--primary">Live Demo</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
